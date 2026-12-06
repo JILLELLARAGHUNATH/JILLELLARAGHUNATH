@@ -95,17 +95,12 @@ Kalasalingam Academy of Research and Education (KARE) | 2024–2026
 - Backend development and database design
 - Scalable application development
 
-## GitHub Statistics
+## GitHub
 
-<div align="center">
+Explore my GitHub profile and repositories:
 
-<img src="https://github-readme-stats.vercel.app/api?username=JILLELLARAGHUNATH&show_icons=true&theme=tokyonight" height="165" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JILLELLARAGHUNATH&layout=compact&theme=tokyonight" height="165" />
-
-<img src="https://streak-stats.demolab.com?user=JILLELLARAGHUNATH&theme=tokyonight" />
-
-</div>
+- [View my GitHub profile](https://github.com/JILLELLARAGHUNATH)
+- [Explore my public repositories](https://github.com/JILLELLARAGHUNATH?tab=repositories)
 
 ---
 
