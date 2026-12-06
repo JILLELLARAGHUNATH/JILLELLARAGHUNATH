@@ -95,13 +95,19 @@ Kalasalingam Academy of Research and Education (KARE) | 2024–2026
 - Backend development and database design
 - Scalable application development
 
-## GitHub
+## GitHub Overview
 
-Explore my GitHub profile and repositories:
+<div align="center">
 
-- [View my GitHub profile](https://github.com/JILLELLARAGHUNATH)
-- [Explore my public repositories](https://github.com/JILLELLARAGHUNATH?tab=repositories)
+<img src="assets/github-overview.svg" alt="Raghunath Jillella GitHub Overview" width="100%" />
 
+<p>
+  <a href="https://github.com/JILLELLARAGHUNATH">Visit my GitHub Profile</a>
+  &nbsp; • &nbsp;
+  <a href="https://github.com/JILLELLARAGHUNATH?tab=repositories">Explore my Repositories</a>
+</p>
+
+</div>
 ---
 
 <div align="center">
