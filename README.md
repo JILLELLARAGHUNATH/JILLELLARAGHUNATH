@@ -6,7 +6,7 @@
 
 ### Full Stack Developer | Python Developer | ECE Graduate
 
-Building practical software solutions through full-stack development, Python, databases, and emerging technologies.
+I build practical web applications and software tools, with an interest in backend engineering, databases, and data-driven systems.
 
 <p>
   <a href="https://www.linkedin.com/in/raghunath-jillella-a69555268/">LinkedIn</a> •
@@ -20,79 +20,75 @@ Building practical software solutions through full-stack development, Python, da
 
 ## About Me
 
-- Full Stack Developer at **Persevex LLP**, Bengaluru.
 - B.Tech graduate in Electronics and Communication Engineering from **Kalasalingam Academy of Research and Education (KARE)**.
-- Minor Degree in Quantum Technology.
-- Interested in full-stack development, backend engineering, data analytics, and emerging technologies.
-- Experienced in developing web applications, database-driven systems, and image-processing projects.
-- Continuously learning and improving my software engineering skills.
+- Completed a Minor Degree in **Quantum Technology**.
+- Interested in full-stack development, Python, backend engineering, databases, and data analytics.
+- Building practical applications that solve everyday workflow and productivity problems.
+- Continuously learning through hands-on projects and collaboration.
 
 ## Technical Skills
 
-**Programming & Query Languages**
-- Python, JavaScript, TypeScript, SQL
+**Languages:** Python, JavaScript, TypeScript, SQL
 
-**Frontend Development**
-- HTML, CSS, React.js, Next.js, Vite, Tailwind CSS
+**Frontend:** HTML, CSS, React.js, Next.js, Vite, Tailwind CSS
 
-**Backend & Databases**
-- Flask, Node.js, MySQL, SQLite, PostgreSQL, Supabase
+**Backend & Databases:** Flask, Node.js, MySQL, SQLite, PostgreSQL, Supabase, Firebase
 
-**Tools & Platforms**
-- Git, GitHub, VS Code, MATLAB, Arduino
+**Tools & Platforms:** Git, GitHub, VS Code, MATLAB, Arduino, Vercel
 
-**Other Technical Areas**
-- Power BI, Data Analysis, Image Processing, Computer Vision, AI/ML, IoT
+**Other Areas:** Data Analysis, Image Processing, Computer Vision, AI/ML, IoT
 
 ## Featured Projects
 
-### 1. Persevex WorkSync
-Workforce attendance and management platform designed to streamline employee attendance, team management, leave tracking, and reporting.
+### [MyExpenseTracker](https://github.com/JILLELLARAGHUNATH/MyExpenseTracker)
+A personal expense tracker with income and expense management, transaction history, summaries, and cloud synchronization across devices.
 
-**Technologies:** Next.js, React, TypeScript, Prisma, PostgreSQL, Supabase
+**Technologies:** JavaScript, Firebase, Chart.js, HTML, CSS
 
-### 2. Offer Letter & Certificate Generator
-A document-generation application for creating offer letters and certificates, with PDF generation, bulk processing, and document verification features.
+### [Persevex WorkSync](https://github.com/JILLELLARAGHUNATH/Persevex-Worksync)
+A workforce attendance and management application focused on employee attendance, team workflows, leave tracking, and reporting. *(Private repository.)*
+
+**Technologies:** Next.js, React, TypeScript, PostgreSQL, Supabase
+
+### [Offer Letter & Certificate Generator](https://github.com/JILLELLARAGHUNATH/persevex-offer-letter-generator)
+A document-generation application for preparing offer letters and certificates, including PDF generation and bulk processing.
 
 **Technologies:** Python, Flask, Supabase, SQLite, HTML, CSS, JavaScript
 
-### 3. Weed Detection Using Image Processing
-A MATLAB-based image-processing project that identifies potential weed regions using color-space analysis, thresholding, and morphological operations.
-
-**Technologies:** MATLAB, Image Processing
-
-### 4. Developer Portfolio
-A personal portfolio website showcasing my technical skills, projects, and professional profile.
+### [Developer Portfolio](https://github.com/JILLELLARAGHUNATH/Portfolio)
+A personal portfolio showcasing my projects, technical skills, and professional profile.
 
 **Technologies:** React, TypeScript, Vite, Tailwind CSS
 
-### 5. Student Management System
-A database-driven application for managing student information and performing CRUD operations.
+### [Weed Detection](https://github.com/JILLELLARAGHUNATH/weed-detection)
+An image-processing project that identifies potential weed regions using image analysis techniques.
+
+**Technologies:** MATLAB, Image Processing
+
+### [Student Management System](https://github.com/JILLELLARAGHUNATH/Student-Management-System-)
+A database-driven application for managing student information and CRUD operations.
 
 **Technologies:** Python, SQLite, HTML, CSS
 
 ## Experience
 
-**Full Stack Developer — Persevex LLP**
-- Working on software development and application-building activities.
-
 **MATLAB Image Processing Intern — Youngminds**
 - May 2024 – July 2024
-- Worked on image-processing concepts and MATLAB-based technical tasks.
+- Worked with image-processing concepts and MATLAB-based technical tasks.
 
 ## Education
 
-**B.Tech — Electronics and Communication Engineering**
+**B.Tech — Electronics and Communication Engineering**  
 Kalasalingam Academy of Research and Education (KARE) | 2022–2026
 
-**Minor Degree — Quantum Technology**
+**Minor Degree — Quantum Technology**  
 Kalasalingam Academy of Research and Education (KARE) | 2024–2026
 
 ## Currently Learning
 
-- Data Engineering fundamentals
-- Cloud computing and deployment
 - Backend development and database design
+- Data engineering fundamentals
+- Cloud computing and deployment
 - Scalable application development
 
 ## GitHub Overview
@@ -108,6 +104,7 @@ Kalasalingam Academy of Research and Education (KARE) | 2024–2026
 </p>
 
 </div>
+
 ---
 
 <div align="center">
