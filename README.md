@@ -6,7 +6,7 @@
 
 ### Full Stack Developer | Python Developer | ECE Graduate
 
-I build practical web applications and software tools, with an interest in backend engineering, databases, and data-driven systems.
+I build practical web applications and software tools, with an interest in backend engineering, databases, automation, and data-driven systems.
 
 <p>
   <a href="https://www.linkedin.com/in/raghunath-jillella-a69555268/">LinkedIn</a> •
@@ -20,23 +20,27 @@ I build practical web applications and software tools, with an interest in backe
 
 ## About Me
 
-- B.Tech graduate in Electronics and Communication Engineering from **Kalasalingam Academy of Research and Education (KARE)**.
+- Full Stack Developer at **Persevex LLP**, Bengaluru.
+- B.Tech in **Electronics and Communication Engineering** from **Kalasalingam Academy of Research and Education (KARE)**, graduating in 2026.
 - Completed a Minor Degree in **Quantum Technology**.
-- Interested in full-stack development, Python, backend engineering, databases, and data analytics.
-- Building practical applications that solve everyday workflow and productivity problems.
-- Continuously learning through hands-on projects and collaboration.
+- Interested in backend development, Python, databases, data analytics, AI/ML, computer vision, and IoT.
+- I enjoy building practical applications that improve workflows and solve real-world problems.
 
 ## Technical Skills
 
-**Languages:** Python, JavaScript, TypeScript, SQL
+**Programming Languages:** Python, JavaScript, TypeScript, SQL, C (Basics)
 
-**Frontend:** HTML, CSS, React.js, Next.js, Vite, Tailwind CSS
+**Frontend Development:** HTML5, CSS3, React.js, Next.js, Vite, Tailwind CSS
 
-**Backend & Databases:** Flask, Node.js, MySQL, SQLite, PostgreSQL, Supabase, Firebase
+**Backend Development:** Flask, Node.js, REST API fundamentals
 
-**Tools & Platforms:** Git, GitHub, VS Code, MATLAB, Arduino, Vercel
+**Databases:** MySQL, SQLite, PostgreSQL, Supabase, Firebase
 
-**Other Areas:** Data Analysis, Image Processing, Computer Vision, AI/ML, IoT
+**Data, AI & Computer Vision:** Power BI, MATLAB, Image Processing, OpenCV, YOLO, Data Analysis
+
+**Hardware & IoT:** Arduino, IoT Sensors, Embedded Systems fundamentals
+
+**Tools & Platforms:** Git, GitHub, VS Code, Vercel
 
 ## Featured Projects
 
@@ -80,11 +84,16 @@ A frontend appointment-scheduling prototype with doctor selection and day/week c
 
 **Technologies:** Next.js, React, TypeScript, Tailwind CSS
 
-## Experience
+## Professional Experience
 
-**MATLAB Image Processing Intern — Youngminds**
+**Full Stack Developer — Persevex LLP, Bengaluru**
+- April 2026 – Present
+- Building and maintaining WorkSync, an employee and attendance management application.
+- Working across application features and full-stack development workflows.
+
+**MATLAB Image Processing Intern — Youngminds Technology Solutions Pvt. Ltd.**
 - May 2024 – July 2024
-- Worked with image-processing concepts and MATLAB-based technical tasks.
+- Worked on image-processing tasks using MATLAB, including a weed detection project for agricultural applications.
 
 ## Education
 
@@ -93,6 +102,18 @@ Kalasalingam Academy of Research and Education (KARE) | 2022–2026
 
 **Minor Degree — Quantum Technology**  
 Kalasalingam Academy of Research and Education (KARE) | 2024–2026
+
+## Certifications
+
+- Power BI for Beginners — Simplilearn
+- MATLAB Chapter First Year in AI — MathWorks India and KARE
+- SQL — HackerRank
+- Python Programming
+
+## Achievements
+
+- **1st Prize — IEEE RAS KARE Idea Pitch (August 2025):** IoT Smart Parking with Wireless EV Charging.
+- **1st Prize — Ideathon (March 2026):** VAWT-based highway wind energy harvesting with dynamic wireless EV charging.
 
 ## Currently Learning
 
