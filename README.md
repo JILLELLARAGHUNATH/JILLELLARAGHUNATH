@@ -46,7 +46,7 @@ A personal expense tracker with income and expense management, transaction histo
 **Technologies:** JavaScript, Firebase, Chart.js, HTML, CSS
 
 ### [Persevex WorkSync](https://github.com/JILLELLARAGHUNATH/Persevex-Worksync)
-A workforce attendance and management application focused on employee attendance, team workflows, leave tracking, and reporting. *(Private repository.)*
+A workforce attendance and management application focused on employee attendance, team workflows, leave tracking, and reporting.
 
 **Technologies:** Next.js, React, TypeScript, PostgreSQL, Supabase
 
@@ -69,6 +69,16 @@ An image-processing project that identifies potential weed regions using image a
 A database-driven application for managing student information and CRUD operations.
 
 **Technologies:** Python, SQLite, HTML, CSS
+
+### [Calculator using Tkinter](https://github.com/JILLELLARAGHUNATH/Calculator-using-Tkinter)
+A Python desktop calculator with a Tkinter graphical interface. Supports basic arithmetic, parentheses, decimals, modulo, and guarded expression evaluation.
+
+**Technologies:** Python, Tkinter, AST
+
+### [Hospital Appointment Scheduler](https://github.com/JILLELLARAGHUNATH/Hospital-Scheduler)
+A frontend appointment-scheduling prototype with doctor selection and day/week calendar views using sample data.
+
+**Technologies:** Next.js, React, TypeScript, Tailwind CSS
 
 ## Experience
 
