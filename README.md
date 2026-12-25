@@ -93,6 +93,28 @@ A frontend appointment-scheduling prototype with doctor selection and day/week c
 
 **Technologies:** Next.js, React, TypeScript, Tailwind CSS
 
+## Project Visual Showcase
+
+### MyExpenseTracker — Application architecture
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/JILLELLARAGHUNATH/MyExpenseTracker/main/docs/architecture.svg" alt="MyExpenseTracker application architecture diagram" width="100%" />
+</p>
+
+[Open the live application](https://my-expense-tracker-phi-ten.vercel.app/) · [View source code](https://github.com/JILLELLARAGHUNATH/MyExpenseTracker)
+
+### Offer Letter & Certificate Generator — Product walkthrough
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/JILLELLARAGHUNATH/persevex-offer-letter-generator/main/docs/screenshots/persevex-app-workflow.gif" alt="Animated walkthrough of the offer letter and certificate generator" width="90%" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/JILLELLARAGHUNATH/persevex-offer-letter-generator/main/docs/screenshots/offer-letter.png" alt="Offer letter generator application screenshot" width="90%" />
+</p>
+
+[View the project README and additional screenshots](https://github.com/JILLELLARAGHUNATH/persevex-offer-letter-generator)
+
 ## Professional Experience
 
 **Full Stack Developer — Persevex LLP, Bengaluru**
