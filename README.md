@@ -45,9 +45,18 @@ I build practical web applications and software tools, with an interest in backe
 ## Featured Projects
 
 ### [MyExpenseTracker](https://github.com/JILLELLARAGHUNATH/MyExpenseTracker)
-A personal expense tracker with income and expense management, transaction history, summaries, and cloud synchronization across devices.
 
-**Technologies:** JavaScript, Firebase, Chart.js, HTML, CSS
+A responsive personal finance application for managing income and expenses, monitoring monthly financial activity, and understanding spending patterns.
+
+- Google sign-in with a personal dashboard.
+- Transaction management with search and filters.
+- Monthly summaries, spending breakdowns, and interactive charts.
+- PDF transaction reports and data backup/restore.
+- Firebase cloud synchronization across devices.
+
+**Technologies:** JavaScript, Firebase Authentication, Firebase Realtime Database, Chart.js, jsPDF, HTML, CSS
+
+**[Live Demo](https://my-expense-tracker-phi-ten.vercel.app/) · [Source Code](https://github.com/JILLELLARAGHUNATH/MyExpenseTracker)**
 
 ### [Persevex WorkSync](https://github.com/JILLELLARAGHUNATH/Persevex-Worksync)
 A workforce attendance and management application focused on employee attendance, team workflows, leave tracking, and reporting.
