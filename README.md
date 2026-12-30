@@ -1,3 +1,11 @@
+<p align="right">
+  <a href="https://buymeacoffee.com/raghunath" target="_blank">
+    <img src="https://img.shields.io/badge/%E2%98%95_Buy_Me_a_Coffee-Support-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee — Support my work" />
+    <br />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2500&pause=900&color=9B6B00&center=true&vCenter=true&width=260&lines=Support+My+Journey;Fuel+My+Next+Project;Your+Support+Matters" alt="Support My Journey — Fuel My Next Project — Your Support Matters" />
+  </a>
+</p>
+
 # Hi, I'm Raghunath Jillella 👋
 
 **Full Stack Developer | Python | React | Next.js**
@@ -117,15 +125,7 @@ Kalasalingam Academy of Research and Education
 - **GitHub:** [github.com/JILLELLARAGHUNATH](https://github.com/JILLELLARAGHUNATH)
 - **Portfolio:** [raghunath-jillella.vercel.app](https://raghunath-jillella.vercel.app)
 
-### ☕ Buy Me a Coffee
 
-If you enjoy my projects or find my work helpful, you can support me with a coffee.
-
-<p>
-  <a href="https://buymeacoffee.com/raghunath">
-    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20My%20Work-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee" />
-  </a>
-</p>
 
 ---
 
