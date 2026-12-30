@@ -40,7 +40,9 @@ I’m a Full Stack Developer at **Persevex LLP**, interested in building practic
       </ul>
     </td>
     <td width="35%" align="right" valign="middle">
-      <img src="./assets/developer-coding.png" width="230" alt="Developer coding and continuously learning" />
+      <a href="https://raghunath-jillella.vercel.app/" target="_blank">
+          <img src="./assets/developer-coding.png" width="230" alt="Visit my portfolio website" />
+        </a>
     </td>
   </tr>
 </table>
