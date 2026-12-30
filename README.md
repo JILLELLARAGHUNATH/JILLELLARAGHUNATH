@@ -1,9 +1,6 @@
-<p align="right">
-  <a href="https://buymeacoffee.com/raghunath" target="_blank">
-    <img src="https://raw.githubusercontent.com/JILLELLARAGHUNATH/JILLELLARAGHUNATH/main/assets/Buy%20Me%20A%20Coffee.gif" width="100" align="middle" alt="Animated Buy Me A Coffee logo" />
-    <img src="https://readme-typing-svg.demolab.com?font=Lobster&size=29&duration=2600&pause=1000&color=FFB000&center=true&vCenter=true&width=330&height=58&lines=Buy+Me+A+Coffee+%E2%98%95" alt="Buy Me A Coffee" />
-  </a>
-</p>
+[![Buy Me A Coffee](https://raw.githubusercontent.com/JILLELLARAGHUNATH/JILLELLARAGHUNATH/main/assets/Buy%20Me%20A%20Coffee.gif)](https://buymeacoffee.com/raghunath)
+
+[![Buy Me A Coffee](https://readme-typing-svg.demolab.com?font=Lobster&size=29&duration=2600&pause=1000&color=FFB000&center=true&vCenter=true&width=330&height=58&lines=BUY+ME+A+COFFEE+%E2%98%95)](https://buymeacoffee.com/raghunath)
 
 # Hi, I'm Raghunath Jillella 👋
 
