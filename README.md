@@ -1,7 +1,7 @@
 <p align="right">
   <a href="https://buymeacoffee.com/raghunath" target="_blank">
     <img src="./assets/Buy%20Me%20A%20Coffee.png" width="92" align="middle" alt="Buy Me A Coffee" />
-    <img src="https://readme-typing-svg.demolab.com?font=Verdana&size=20&weight=700&duration=1800&pause=650&color=F59E0B&center=true&vCenter=true&width=350&height=48&lines=%E2%98%95+SUPPORT+MY+WORK;%E2%98%95+BUY+ME+A+COFFEE;%E2%9C%A8+FUEL+MY+NEXT+PROJECT" alt="Support My Work — Buy Me A Coffee — Fuel My Next Project" />
+    <img src="https://readme-typing-svg.demolab.com?font=Verdana&size=22&weight=700&duration=2200&pause=1000&color=FFB000&center=true&vCenter=true&width=310&height=52&lines=%E2%98%95+BUY+ME+A+COFFEE" alt="☕ BUY ME A COFFEE" />
   </a>
 </p>
 
