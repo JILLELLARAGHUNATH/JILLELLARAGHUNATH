@@ -20,10 +20,21 @@ I’m a Full Stack Developer at **Persevex LLP**, interested in building practic
 
 ### 👨‍💻 About Me
 
-- Full Stack Developer at Persevex LLP.
-- B.Tech graduate in Electronics and Communication Engineering.
-- Interested in full-stack development, backend systems, and database-driven applications.
-- Focused on building practical projects and continuously improving my technical skills.
+<table>
+  <tr>
+    <td width="65%" valign="middle">
+      <ul>
+        <li>Full Stack Developer at Persevex LLP.</li>
+        <li>B.Tech graduate in Electronics and Communication Engineering.</li>
+        <li>Interested in full-stack development, backend systems, and database-driven applications.</li>
+        <li>Focused on building practical projects and continuously improving my technical skills.</li>
+      </ul>
+    </td>
+    <td width="35%" align="right" valign="middle">
+      <img src="./assets/developer-coding.png" width="230" alt="Developer coding and continuously learning" />
+    </td>
+  </tr>
+</table>
 
 ### 🧰 Tech Stack
 
