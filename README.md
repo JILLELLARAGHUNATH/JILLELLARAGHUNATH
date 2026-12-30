@@ -118,6 +118,7 @@ Kalasalingam Academy of Research and Education
 
 - **Email:** [jillellaraghunath@gmail.com](mailto:jillellaraghunath@gmail.com)
 - **LinkedIn:** [linkedin.com/in/raghunath-jillella-a69555268](https://www.linkedin.com/in/raghunath-jillella-a69555268/)
+- **Instagram:** [@raghunath_jillella](https://www.instagram.com/raghunath_jillella/)
 - **GitHub:** [github.com/JILLELLARAGHUNATH](https://github.com/JILLELLARAGHUNATH)
 - **Portfolio:** [raghunath-jillella.vercel.app](https://raghunath-jillella.vercel.app)
 
