@@ -1,7 +1,9 @@
 <p align="right">
   <a href="https://buymeacoffee.com/raghunath" target="_blank">
-    <img src="https://raw.githubusercontent.com/JILLELLARAGHUNATH/JILLELLARAGHUNATH/main/assets/Buy%20Me%20A%20Coffee.gif" width="64" height="51" alt="Buy Me A Coffee" />
-    <img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-Support%20my%20work-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000" height="30" alt="Buy Me A Coffee — Support my work" />
+    <img src="https://raw.githubusercontent.com/JILLELLARAGHUNATH/JILLELLARAGHUNATH/main/assets/Buy%20Me%20A%20Coffee.png" width="72" alt="Buy Me A Coffee — click to support my work" />
+  </a>
+  <a href="https://buymeacoffee.com/raghunath" target="_blank">
+    <img src="https://readme-typing-svg.demolab.com?font=Roboto&weight=700&size=20&duration=2500&pause=900&color=FFB000&vCenter=true&width=230&height=38&lines=BUY+ME+A+COFFEE+%E2%98%95" alt="Animated text: Buy Me A Coffee" />
   </a>
 </p>
 
