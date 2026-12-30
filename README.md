@@ -1,8 +1,7 @@
 <p align="right">
   <a href="https://buymeacoffee.com/raghunath" target="_blank">
-    <img src="https://img.shields.io/badge/%E2%98%95_Buy_Me_a_Coffee-Support-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee — Support my work" />
-    <br />
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2500&pause=900&color=9B6B00&center=true&vCenter=true&width=260&lines=Support+My+Journey;Fuel+My+Next+Project;Your+Support+Matters" alt="Support My Journey — Fuel My Next Project — Your Support Matters" />
+    <img src="./assets/Buy%20Me%20A%20Coffee.png" width="92" align="middle" alt="Buy Me A Coffee" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2500&pause=900&color=9B6B00&center=true&vCenter=true&width=230&lines=Support+My+Work;Buy+Me+A+Coffee;Fuel+My+Next+Project" alt="Support My Work — Buy Me A Coffee — Fuel My Next Project" />
   </a>
 </p>
 
