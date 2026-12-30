@@ -1,11 +1,20 @@
-<p align="right">
-  <a href="https://buymeacoffee.com/raghunath" target="_blank">
-    <img src="https://raw.githubusercontent.com/JILLELLARAGHUNATH/JILLELLARAGHUNATH/main/assets/Buy%20Me%20A%20Coffee.png" width="72" alt="Buy Me A Coffee — click to support my work" />
-  </a>
-  <a href="https://buymeacoffee.com/raghunath" target="_blank">
-    <img src="https://readme-typing-svg.demolab.com?font=Roboto&weight=700&size=20&duration=2500&pause=900&color=FFB000&vCenter=true&width=230&height=38&lines=BUY+ME+A+COFFEE+%E2%98%95" alt="Animated text: Buy Me A Coffee" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="58%" valign="middle">
+      <strong>☕ Enjoying my work?</strong><br />
+      Your support helps me keep learning, building projects, and sharing useful work.<br />
+      <a href="https://buymeacoffee.com/raghunath" target="_blank">Support my journey</a>
+    </td>
+    <td width="42%" align="right" valign="middle">
+      <a href="https://buymeacoffee.com/raghunath" target="_blank">
+        <img src="https://raw.githubusercontent.com/JILLELLARAGHUNATH/JILLELLARAGHUNATH/main/assets/Buy%20Me%20A%20Coffee.png" width="72" alt="Buy Me A Coffee — click to support my work" />
+      </a>
+      <a href="https://buymeacoffee.com/raghunath" target="_blank">
+        <img src="https://readme-typing-svg.demolab.com?font=Roboto&weight=700&size=20&duration=2500&pause=900&color=FFB000&vCenter=true&width=230&height=38&lines=BUY+ME+A+COFFEE+%E2%98%95" alt="Animated text: Buy Me A Coffee" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 # Hi, I'm Raghunath Jillella 👋
 
