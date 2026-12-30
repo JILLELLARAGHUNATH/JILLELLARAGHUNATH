@@ -117,6 +117,16 @@ Kalasalingam Academy of Research and Education
 - **GitHub:** [github.com/JILLELLARAGHUNATH](https://github.com/JILLELLARAGHUNATH)
 - **Portfolio:** [raghunath-jillella.vercel.app](https://raghunath-jillella.vercel.app)
 
+### ☕ Buy Me a Coffee
+
+If you enjoy my projects or find my work helpful, you can support me with a coffee.
+
+<p>
+  <a href="https://buymeacoffee.com/raghunath">
+    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20My%20Work-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee" />
+  </a>
+</p>
+
 ---
 
 <p align="center">
